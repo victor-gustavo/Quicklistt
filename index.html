@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,46 @@
     <link rel="stylesheet" href="style/index.css">
 </head>
 <body>
-    
+    <header>
+        <img src="assets/logo.svg" alt="logo_Quicklist">
+        <img src="assets/quicklist.svg" alt="escrita_quicklist">
+    </header>
+
+    <main>
+        <div id="tittle">
+            <img src="assets/icons/link-button.svg" alt="">
+            <h2>Compras da semana</h2>
+        </div>
+
+        <form method="post">
+            <input type="text" id="taskname" placeholder="Adicione um novo item">
+            <button type="submit">Adicionar item</button>
+        </form>
+
+        <ul>
+            <li>
+                <div id="rad-checked">
+                    <input type="checkbox" name="box-task" id="box-task">
+                </div>
+
+                <div id="task-container">
+                    <span>Pão de forma</span>
+                </div>
+
+                <button id="remove-task">
+                    <img src="assets/icons/icon delete.svg" alt="">
+                </button>
+            </li>
+        </ul>
+
+        <div id="container-task-remove">
+           <div id="message-error">
+                <img src="assets/icons/warning-circle-filled.svg" alt="">
+                <span>O item foi removido da lista</span>
+           </div> 
+
+           <img src="assets/icons/delete-small.svg" alt="">
+        </div>
+    </main>
 </body>
 </html>

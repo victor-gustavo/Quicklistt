@@ -1,0 +1,46 @@
+form{
+    display: flex;
+    gap: .5rem;
+    width: 100%;
+    margin: 2.5rem auto;
+        
+    & input, button{
+        padding: 1rem;
+        border-radius: .5rem;
+        border: none;
+        width: 100%;
+    }
+
+    & input{
+        flex: 2;
+        border: 1px solid var(--border-primary);
+        
+        &:hover{
+            border: 1px solid var(--border-hover);
+            transition: .25s;
+        }
+
+        &::placeholder{
+            color: var(--content-tertiary);
+        }
+    }
+
+    & button{
+        flex: 1;
+        background-color: var(--color-brand);
+        color: var(--always-white);
+
+        &:hover{
+            background-color: var(--color-brand-hover);
+            transition: .25s;
+        }
+    }
+}
+
+@media (width <= 60rem){
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+}

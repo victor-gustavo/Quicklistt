@@ -15,6 +15,7 @@
     --color-brand: #CA3884;
     --color-brand-hover: #A52C6B;
     --color-danger: #C93847;
+    --color-danger-hover: #fa021bb9;
 
     /*content*/
     --content-primary: #080B12;
@@ -25,6 +26,7 @@
     /*border*/
     --border-primary: #D1D5DB;
     --border-hover: #B9C2D0;
+    --border-checked: #06AD06;
 
     /*fontes*/
     --ff-inter: "Inter", sans-serif;
@@ -32,4 +34,13 @@
     --label: 600 1rem/1.25rem var(--ff-inter);
     --paragraph: 500 1rem/1.25rem var(--ff-inter);
     --link: 500 .875rem/1rem var(--ff-inter)
+}
+
+body{
+    background-color: var(--background-primary);
+    font: var(--paragraph);
+}
+
+input, button, span{
+    font: var(--label);
 }
