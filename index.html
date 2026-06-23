@@ -19,27 +19,31 @@
         </div>
 
         <form method="post">
-            <input type="text" id="taskname" placeholder="Adicione um novo item">
+            <input type="text" id="task-item" placeholder="Adicione um novo item">
             <button type="submit">Adicionar item</button>
         </form>
-
+        
         <ul>
+         <!--
+        lista do item ficticia
             <li>
-                <div id="rad-checked">
-                    <input type="checkbox" name="box-task" id="box-task">
+                <div class="rad-checked">
+                    <input type="checkbox" name="box-task" class="box-checked">
                 </div>
 
-                <div id="task-container">
+                <div class="item-name-container">
                     <span>Pão de forma</span>
                 </div>
 
-                <button id="remove-task">
+                <button class="remove-item">
                     <img src="assets/icons/icon delete.svg" alt="">
                 </button>
             </li>
+            -->
         </ul>
+        
 
-        <div id="container-task-remove">
+        <div class="container-item-removed" >
            <div id="message-error">
                 <img src="assets/icons/warning-circle-filled.svg" alt="">
                 <span>O item foi removido da lista</span>
@@ -48,5 +52,7 @@
            <img src="assets/icons/delete-small.svg" alt="">
         </div>
     </main>
+
+    <script src="script.js"></script>
 </body>
 </html>

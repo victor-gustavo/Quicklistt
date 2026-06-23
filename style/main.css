@@ -31,7 +31,7 @@ main{
             gap: .5rem;
             align-items: center;
 
-            & #rad-checked{
+            & .rad-checked{
                 position: relative;
                 border: 1px solid red;
                 display: grid;
@@ -55,14 +55,14 @@ main{
                 }
             }
 
-            & #task-container{
+            & .item-name-container{
                 display: flex;
                 align-items: center;
                 gap: .5rem;
                 width: 100%;
             }
 
-            & #remove-task{
+            & .remove-item{
                 display: flex;
                 align-items: center;
                 border: none;
@@ -80,7 +80,7 @@ main{
 
     }
 
-    & #container-task-remove{
+    & .container-item-removed{
         display: flex;
         margin-top: 3rem;
         width: 100%;
@@ -89,9 +89,7 @@ main{
         padding: .75rem;
         border-radius: .5rem;
         align-items: center;
-        animation-name: remove;
         animation-duration: 5s;
-        animation-delay: .5s;
         animation-fill-mode: backwards;
         transform: translateY(.5rem);
         opacity: 0;

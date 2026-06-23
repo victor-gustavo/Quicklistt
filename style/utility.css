@@ -1,0 +1,8 @@
+.purchased-item{
+    background-color: var(--content-tertiary);
+    transition: 1s;
+}
+
+.visible{
+    animation-name:remove ;
+}
